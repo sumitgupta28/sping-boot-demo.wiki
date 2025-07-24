@@ -4,7 +4,11 @@
 
 <img width="1349" height="435" alt="image" src="https://github.com/user-attachments/assets/a3a5982b-f7f2-47c0-87f4-ac3aa9afd06c" />
 
+<img width="680" height="664" alt="image" src="https://github.com/user-attachments/assets/775ac42a-0fc7-4403-9446-e5d1ad99bfc0" />
+
 <img width="768" height="287" alt="image" src="https://github.com/user-attachments/assets/2641d3c9-14fb-4497-9191-97586b472b62" />
+
+
 
 
 Filters intercept requests before they reach the DispatcherServlet, making them ideal for coarse-grained tasks such as:
